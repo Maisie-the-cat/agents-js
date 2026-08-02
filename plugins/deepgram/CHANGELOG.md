@@ -1,5 +1,12 @@
 # @livekit/agents-plugin-deepgram
 
+## 1.6.2
+
+### Patch Changes
+
+- Updated dependencies [[`20e4fb9`](https://github.com/livekit/agents-js/commit/20e4fb9ef5710b34a24bb3fa505334d753d82a5a), [`8260fa1`](https://github.com/livekit/agents-js/commit/8260fa1ee4ea1ec3b111e87475aa89f49ec4dadf)]:
+  - @livekit/agents@1.6.2
+
 ## 1.6.1
 
 ### Patch Changes
